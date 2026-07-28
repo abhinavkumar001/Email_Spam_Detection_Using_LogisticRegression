@@ -1,6 +1,6 @@
 # 📧 Email Spam Detection Using Logistic Regression
 
-A Machine Learning project that classifies emails as **Spam** or **Not Spam** using Natural Language Processing (NLP) techniques. The project uses **TF-IDF Vectorization**, **Logistic Regression**, and **SGDClassifier** with **custom threshold optimization** for binary email classification.
+A Machine Learning project that classifies emails as **Spam** or **Not Spam**. The project uses **TF-IDF Vectorization**, **Logistic Regression**, and **SGDClassifier** with **custom threshold optimization** for binary email classification.
 
 ---
 
@@ -88,22 +88,11 @@ Congratulations! You have won a free iPhone. Click here to claim your prize.
 Output
 
 ```
-Prediction : Spam
-Spam Probability : 0.97
+Prediction: Spam
+Spam Probability: 0.6725
+Threshold: 0.34999999999999987
 ```
 
-Input
-
-```
-Same. Wanna plan a trip sometime then?
-```
-
-Output
-
-```
-Prediction : Not Spam
-Spam Probability : 0.03
-```
 
 ## 👨‍💻 Author
 
